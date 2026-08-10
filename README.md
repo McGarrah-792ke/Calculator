@@ -9,7 +9,7 @@ What better way to relearn how to program than to create a calculator? In high s
 But anyway, I obviously lost the skill of programming because I haven't written or even looked at a line of code in a few years. Now, I figured I should get back into it because having at least basic programming skills is benefitial, and I don't want to lie on my resume. It is a very versatile skill. Hopefully my traumatic computer programming class memories don't come back to haunt me.
 
 ### Overview
-This is a simple calculator program that allows numbers to be added, sutracted, multiplied, and divided. It is not fancy or impressive.
+This is a simple calculator program that that can perform addiction, subtraction, multiplication, and division. It is not fancy or impressive.
 
 I started working on this project August 10, 2026.
 - Time worked on this project: 2 hours (and counting)
