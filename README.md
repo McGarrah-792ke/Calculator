@@ -12,13 +12,13 @@ But anyway, I obviously lost the skill of programming because I haven't written 
 This is a simple calculator program that allows numbers to be added, sutracted, multiplied, and divided. It is not fancy or impressive.
 
 I started working on this project August 10, 2026.
-- Time worked on this project: 2 hours
+- Time worked on this project: 2 hours (and counting)
 
 ### Project Goals
 - The primary goal of this project is to relearn Python by creating a simple calculator that runs in the terminal.
 - The secondary goal of this project is to create a calulator logic game application.
 - The tertiary goal of this project is to not lose sanity over it because this is just for fun and not serious at all.
 
-### Acknowledgements
+## Acknowledgements
 Thank you to whatever inspired me to start programming again (I do not remember what it was).
 Inspired by a faint memory of a calculator assignment I had in a beginning programming class in high school. I don't think I even actually did that assignment.
