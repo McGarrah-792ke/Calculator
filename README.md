@@ -21,4 +21,5 @@ I started working on this project August 10, 2026.
 
 ## Acknowledgements
 Thank you to whatever inspired me to start programming again (I do not remember what it was).
+
 Inspired by a faint memory of a calculator assignment I had in a beginning programming class in high school. I don't think I even actually did that assignment.
